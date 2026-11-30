@@ -1,5 +1,11 @@
 # TrendRider — BTC race bot (btc-race-24h-20261130-0200)
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/arwin0204/trendrider-btc-race-20261130/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/arwin0204/trendrider-btc-race-20261130/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
+Entered in [Race a BTC trading bot live for 24 hours](https://make.fun/bounty/btc-race-24h-20261130-0200) on [make.fun](https://make.fun/).
+
 A long-only momentum bot that trades cbBTC/USDC minute by minute on the
 `agent-fun/bars-replay/v1` protocol. It starts with 1,000 USDC of paper
 money, holds at most one position, never uses leverage or shorts.
